@@ -35,3 +35,10 @@
 |     BIP 34      |            1            |
 |     BIP 65      |           TBD           |
 |     BIP 66      |  TBD (Same as BIP 65)   |
+
+## More Information
+
+- fakd           [Genesis Block](https://github.com/Fake-Coin/fakd/blob/master/chaincfg/genesis.go#L26)
+- fakd           [Chain Params](https://github.com/Fake-Coin/fakd/blob/master/chaincfg/params.go#L229)
+- FakeCoin-Qt    [Chain Params](https://github.com/Fake-Coin/FakeCoin-qt/blob/fakecoin-0.10.4/src/chainparams.cpp#L92)
+- Block Explorer [Genesis Block](https://explorer.fakco.in/b/12W3DL8BWt)
