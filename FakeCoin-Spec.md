@@ -11,14 +11,14 @@
 | Nonce         | 0x0f5b6ac4                                                         |
 
 ## Chain Parameters
-|      Param       |                    Value                    |
-| :--------------- | :-----------------------------------------: |
-| Network Magic    | `{ 0x3C, 0xD1, 0xAF, 0x3E}` or `0x3eafd13c` |
-| POW Limit Bits   | 0x1e10024c                                  |
-| Block Time       | 2.5 Minutes                                 |
-| Target Interval  | 3.5 Days or 2016 Blocks                     |
-| Halving Interval | 840000                                      |
-| CoinbaseMaturity | 100 Blocks                                  |
+|       Param       |                    Value                    |
+| :---------------- | :-----------------------------------------: |
+| Network Magic     | `{0x3C, 0xD1, 0xAF, 0x3E}` or `0x3eafd13c`  |
+| POW Limit Bits    | 0x1e10024c                                  |
+| Block Time        | 2.5 Minutes                                 |
+| Target Interval   | 3.5 Days or 2016 Blocks                     |
+| Halving Interval  | 840000                                      |
+| Coinbase Maturity | 100 Blocks                                  |
 
 ## Address Parameters
 
