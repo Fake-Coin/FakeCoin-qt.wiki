@@ -30,11 +30,11 @@
 
 ## Activations
 
-|       BIP       |         Height          |
-| :-------------: | :---------------------: |
-|     BIP 34      |            1            |
-|     BIP 65      |           TBD           |
-|     BIP 66      |  TBD (Same as BIP 65)   |
+|       BIP       |    Height     |
+| :-------------: | :-----------: |
+|     BIP 34      |       1       |
+|     BIP 65      |     40111     |
+|     BIP 66      |     40111     |
 
 ## More Information
 
